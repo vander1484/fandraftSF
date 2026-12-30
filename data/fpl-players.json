@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T16:11:36.040415+00:00",
+  "generatedAt": "2026-12-30T15:48:06.754888+00:00",
   "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
-  "playerCount": 691,
+  "playerCount": 692,
   "players": [
     {
       "id": "fpl-8",
@@ -20,7 +20,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t3.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p466075.png",
       "status": "a",
-      "selectedByPercent": 33.9
+      "selectedByPercent": 34.1
     },
     {
       "id": "fpl-4",
@@ -35,11 +35,11 @@
       "points": 87,
       "guidePrice": 8.4,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 31.1% of teams.",
+      "note": "Imported from official FPL. Selected by 31.3% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t3.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p226597.png",
       "status": "a",
-      "selectedByPercent": 31.1
+      "selectedByPercent": 31.3
     },
     {
       "id": "fpl-9",
@@ -96,7 +96,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t3.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p199798.png",
       "status": "a",
-      "selectedByPercent": 14.8
+      "selectedByPercent": 14.7
     },
     {
       "id": "fpl-11",
@@ -571,7 +571,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t91.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p494521.png",
       "status": "s",
-      "selectedByPercent": 2.7
+      "selectedByPercent": 2.6
     },
     {
       "id": "fpl-87",
@@ -590,7 +590,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t94.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p191866.png",
       "status": "a",
-      "selectedByPercent": 8.8
+      "selectedByPercent": 8.5
     },
     {
       "id": "fpl-84",
@@ -761,7 +761,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t94.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444765.png",
       "status": "a",
-      "selectedByPercent": 1.1
+      "selectedByPercent": 0.9
     },
     {
       "id": "fpl-114",
@@ -776,10 +776,10 @@
       "points": 71,
       "guidePrice": 4.5,
       "lastSeasonPrice": 0,
-      "note": "Chance next round: 100%",
+      "note": "Status: D | Unspecified injury - 75% chance of playing | Chance next round: 75%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p204120.png",
-      "status": "a",
+      "status": "d",
       "selectedByPercent": 0.7
     },
     {
@@ -811,7 +811,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "DEF",
-      "points": 32,
+      "points": 33,
       "guidePrice": 4.5,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -830,14 +830,14 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "DEF",
-      "points": 115,
-      "guidePrice": 5.8,
+      "points": 117,
+      "guidePrice": 5.9,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 56.4% of teams.",
+      "note": "Imported from official FPL. Selected by 56.8% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465730.png",
       "status": "a",
-      "selectedByPercent": 56.4
+      "selectedByPercent": 56.8
     },
     {
       "id": "fpl-116",
@@ -868,7 +868,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "DEF",
-      "points": 61,
+      "points": 64,
       "guidePrice": 4.3,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -887,7 +887,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "DEF",
-      "points": 12,
+      "points": 16,
       "guidePrice": 4.5,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -925,7 +925,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "DEF",
-      "points": 32,
+      "points": 34,
       "guidePrice": 4.9,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -963,14 +963,14 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "DEF",
-      "points": 103,
-      "guidePrice": 5.6,
+      "points": 107,
+      "guidePrice": 5.7,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p610799.png",
       "status": "a",
-      "selectedByPercent": 15.2
+      "selectedByPercent": 15.5
     },
     {
       "id": "fpl-130",
@@ -1103,7 +1103,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t8.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p460028.png",
       "status": "a",
-      "selectedByPercent": 0.9
+      "selectedByPercent": 0.8
     },
     {
       "id": "fpl-145",
@@ -1274,7 +1274,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t9.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p539142.png",
       "status": "a",
-      "selectedByPercent": 0.5
+      "selectedByPercent": 0.4
     },
     {
       "id": "fpl-178",
@@ -1445,7 +1445,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t9.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p461102.png",
       "status": "a",
-      "selectedByPercent": 5.9
+      "selectedByPercent": 5.8
     },
     {
       "id": "fpl-180",
@@ -1483,7 +1483,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t9.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p451284.png",
       "status": "a",
-      "selectedByPercent": 6.4
+      "selectedByPercent": 5.9
     },
     {
       "id": "fpl-633",
@@ -1593,10 +1593,10 @@
       "points": 16,
       "guidePrice": 4.3,
       "lastSeasonPrice": 0,
-      "note": "Status: I | Calf injury - Unknown return date | Chance next round: 0%",
+      "note": "Status: D | Calf injury - 50% chance of playing | Chance next round: 50%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t31.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p172850.png",
-      "status": "i",
+      "status": "d",
       "selectedByPercent": 0.2
     },
     {
@@ -1761,14 +1761,14 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "DEF",
-      "points": 67,
+      "points": 73,
       "guidePrice": 5.5,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t11.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p480455.png",
       "status": "a",
-      "selectedByPercent": 2.2
+      "selectedByPercent": 2.3
     },
     {
       "id": "fpl-231",
@@ -1818,7 +1818,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "DEF",
-      "points": 51,
+      "points": 57,
       "guidePrice": 4.4,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -1837,7 +1837,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "DEF",
-      "points": 30,
+      "points": 36,
       "guidePrice": 4.8,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.3% of teams.",
@@ -1875,14 +1875,14 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "DEF",
-      "points": 58,
+      "points": 66,
       "guidePrice": 6.1,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t11.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p17761.png",
       "status": "a",
-      "selectedByPercent": 10.3
+      "selectedByPercent": 10.4
     },
     {
       "id": "fpl-650",
@@ -1895,7 +1895,7 @@
       "teamCode": 54,
       "position": "DEF",
       "points": 46,
-      "guidePrice": 4.3,
+      "guidePrice": 4.2,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t54.png",
@@ -1952,7 +1952,7 @@
       "teamCode": 54,
       "position": "DEF",
       "points": 51,
-      "guidePrice": 4.5,
+      "guidePrice": 4.4,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.8% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t54.png",
@@ -2065,7 +2065,7 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "DEF",
-      "points": 77,
+      "points": 76,
       "guidePrice": 4.2,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -2087,10 +2087,10 @@
       "points": 41,
       "guidePrice": 4.0,
       "lastSeasonPrice": 0,
-      "note": "Status: D | Concussion - 25% chance of playing | Chance next round: 25%",
+      "note": "Status: I | Concussion - Expected back 2 Jan | Chance next round: 0%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p193278.png",
-      "status": "d",
+      "status": "i",
       "selectedByPercent": 0.5
     },
     {
@@ -2122,14 +2122,14 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "DEF",
-      "points": 61,
+      "points": 62,
       "guidePrice": 3.9,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 5.5% of teams.",
+      "note": "Imported from official FPL. Selected by 5.3% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p108416.png",
       "status": "a",
-      "selectedByPercent": 5.5
+      "selectedByPercent": 5.3
     },
     {
       "id": "fpl-282",
@@ -2144,10 +2144,10 @@
       "points": 49,
       "guidePrice": 4.0,
       "lastSeasonPrice": 0,
-      "note": "Status: D | Calf injury - 50% chance of playing | Chance next round: 50%",
+      "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p232351.png",
-      "status": "d",
+      "status": "a",
       "selectedByPercent": 1.5
     },
     {
@@ -2277,11 +2277,30 @@
       "points": 15,
       "guidePrice": 3.9,
       "lastSeasonPrice": 0,
-      "note": "Status: S | Suspended until 2 Jan | Chance next round: 0%",
+      "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p496181.png",
-      "status": "s",
+      "status": "a",
       "selectedByPercent": 0.3
+    },
+    {
+      "id": "fpl-692",
+      "fplId": 692,
+      "code": 669042,
+      "name": "Robinson",
+      "fullName": "Ben Robinson",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "teamCode": 88,
+      "position": "DEF",
+      "points": 0,
+      "guidePrice": 4.0,
+      "lastSeasonPrice": 0,
+      "note": "Imported from official FPL. Selected by 0.0% of teams.",
+      "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
+      "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p669042.png",
+      "status": "a",
+      "selectedByPercent": 0.0
     },
     {
       "id": "fpl-556",
@@ -2300,7 +2319,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p169359.png",
       "status": "i",
-      "selectedByPercent": 1.0
+      "selectedByPercent": 0.9
     },
     {
       "id": "fpl-305",
@@ -2334,11 +2353,11 @@
       "points": 35,
       "guidePrice": 3.8,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 8.3% of teams.",
+      "note": "Imported from official FPL. Selected by 8.0% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t40.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p219924.png",
       "status": "a",
-      "selectedByPercent": 8.3
+      "selectedByPercent": 8.0
     },
     {
       "id": "fpl-308",
@@ -2483,7 +2502,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "DEF",
-      "points": 22,
+      "points": 23,
       "guidePrice": 4.8,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.4% of teams.",
@@ -2502,14 +2521,14 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "DEF",
-      "points": 85,
+      "points": 91,
       "guidePrice": 4.9,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p226182.png",
       "status": "a",
-      "selectedByPercent": 12.6
+      "selectedByPercent": 12.8
     },
     {
       "id": "fpl-333",
@@ -2540,7 +2559,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "DEF",
-      "points": 61,
+      "points": 75,
       "guidePrice": 4.5,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -2559,13 +2578,13 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "DEF",
-      "points": 56,
+      "points": 57,
       "guidePrice": 4.5,
       "lastSeasonPrice": 0,
-      "note": "Status: D | Groin injury - 50% chance of playing | Chance next round: 50%",
+      "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p243526.png",
-      "status": "d",
+      "status": "a",
       "selectedByPercent": 0.2
     },
     {
@@ -2578,14 +2597,14 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "DEF",
-      "points": 75,
+      "points": 87,
       "guidePrice": 4.6,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p220627.png",
       "status": "a",
-      "selectedByPercent": 3.2
+      "selectedByPercent": 3.3
     },
     {
       "id": "fpl-603",
@@ -2598,7 +2617,7 @@
       "teamCode": 2,
       "position": "DEF",
       "points": 0,
-      "guidePrice": 4.0,
+      "guidePrice": 3.9,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.1% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
@@ -2616,14 +2635,14 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "DEF",
-      "points": 86,
+      "points": 92,
       "guidePrice": 5.5,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 16.3% of teams.",
+      "note": "Imported from official FPL. Selected by 16.6% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p522047.png",
       "status": "a",
-      "selectedByPercent": 16.3
+      "selectedByPercent": 16.6
     },
     {
       "id": "fpl-329",
@@ -2635,7 +2654,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "DEF",
-      "points": 10,
+      "points": 16,
       "guidePrice": 4.2,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -2661,7 +2680,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t14.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445087.png",
       "status": "a",
-      "selectedByPercent": 4.4
+      "selectedByPercent": 4.5
     },
     {
       "id": "fpl-360",
@@ -2756,7 +2775,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t14.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p606702.png",
       "status": "a",
-      "selectedByPercent": 9.1
+      "selectedByPercent": 9.8
     },
     {
       "id": "fpl-358",
@@ -2889,7 +2908,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t14.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
       "status": "d",
-      "selectedByPercent": 10.8
+      "selectedByPercent": 10.7
     },
     {
       "id": "fpl-394",
@@ -2958,7 +2977,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "DEF",
-      "points": 57,
+      "points": 67,
       "guidePrice": 5.8,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -2984,7 +3003,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t43.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p477424.png",
       "status": "a",
-      "selectedByPercent": 18.0
+      "selectedByPercent": 17.9
     },
     {
       "id": "fpl-393",
@@ -2996,7 +3015,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "DEF",
-      "points": 36,
+      "points": 37,
       "guidePrice": 5.3,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -3034,7 +3053,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "DEF",
-      "points": 35,
+      "points": 41,
       "guidePrice": 5.9,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -3053,7 +3072,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "DEF",
-      "points": 32,
+      "points": 38,
       "guidePrice": 6.1,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -3072,7 +3091,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "DEF",
-      "points": 41,
+      "points": 48,
       "guidePrice": 5.4,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 1.6% of teams.",
@@ -3231,7 +3250,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p95658.png",
       "status": "a",
-      "selectedByPercent": 4.0
+      "selectedByPercent": 3.9
     },
     {
       "id": "fpl-419",
@@ -3246,7 +3265,7 @@
       "points": 10,
       "guidePrice": 4.8,
       "lastSeasonPrice": 0,
-      "note": "Status: D | Unspecified injury - 50% chance of playing | Chance next round: 50%",
+      "note": "Status: D | Unspecified injury - 75% chance of playing | Chance next round: 75%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p221820.png",
       "status": "d",
@@ -3358,7 +3377,7 @@
       "teamCode": 4,
       "position": "DEF",
       "points": 29,
-      "guidePrice": 5.0,
+      "guidePrice": 4.9,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t4.png",
@@ -3383,7 +3402,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t4.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p78916.png",
       "status": "a",
-      "selectedByPercent": 0.9
+      "selectedByPercent": 0.8
     },
     {
       "id": "fpl-593",
@@ -3415,13 +3434,13 @@
       "teamCode": 4,
       "position": "DEF",
       "points": 79,
-      "guidePrice": 5.2,
+      "guidePrice": 5.3,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t4.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p487838.png",
       "status": "a",
-      "selectedByPercent": 19.2
+      "selectedByPercent": 18.7
     },
     {
       "id": "fpl-450",
@@ -3687,7 +3706,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t17.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p247348.png",
       "status": "d",
-      "selectedByPercent": 3.5
+      "selectedByPercent": 3.4
     },
     {
       "id": "fpl-469",
@@ -3797,11 +3816,11 @@
       "points": 8,
       "guidePrice": 3.8,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 1.0% of teams.",
+      "note": "Imported from official FPL. Selected by 0.9% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p115556.png",
       "status": "a",
-      "selectedByPercent": 1.0
+      "selectedByPercent": 0.9
     },
     {
       "id": "fpl-499",
@@ -3813,14 +3832,14 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "DEF",
-      "points": 36,
+      "points": 37,
       "guidePrice": 5.3,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p441164.png",
       "status": "a",
-      "selectedByPercent": 5.0
+      "selectedByPercent": 5.1
     },
     {
       "id": "fpl-507",
@@ -3851,7 +3870,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "DEF",
-      "points": 59,
+      "points": 61,
       "guidePrice": 4.3,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -3908,7 +3927,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "DEF",
-      "points": 14,
+      "points": 15,
       "guidePrice": 5.6,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 2.6% of teams.",
@@ -4003,14 +4022,14 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "DEF",
-      "points": 84,
+      "points": 86,
       "guidePrice": 5.1,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p469142.png",
       "status": "a",
-      "selectedByPercent": 18.8
+      "selectedByPercent": 19.2
     },
     {
       "id": "fpl-503",
@@ -4022,7 +4041,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "DEF",
-      "points": 50,
+      "points": 52,
       "guidePrice": 5.0,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -4120,11 +4139,11 @@
       "points": 67,
       "guidePrice": 4.2,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 3.5% of teams.",
+      "note": "Imported from official FPL. Selected by 3.6% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t56.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p487676.png",
       "status": "a",
-      "selectedByPercent": 3.5
+      "selectedByPercent": 3.6
     },
     {
       "id": "fpl-677",
@@ -4219,7 +4238,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t56.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p200834.png",
       "status": "a",
-      "selectedByPercent": 1.6
+      "selectedByPercent": 1.7
     },
     {
       "id": "fpl-539",
@@ -4327,7 +4346,7 @@
       "teamCode": 3,
       "position": "FWD",
       "points": 74,
-      "guidePrice": 7.5,
+      "guidePrice": 7.6,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t3.png",
@@ -4386,11 +4405,11 @@
       "points": 92,
       "guidePrice": 7.0,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 29.5% of teams.",
+      "note": "Imported from official FPL. Selected by 30.1% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t7.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p517052.png",
       "status": "a",
-      "selectedByPercent": 29.5
+      "selectedByPercent": 30.1
     },
     {
       "id": "fpl-55",
@@ -4441,13 +4460,13 @@
       "teamCode": 91,
       "position": "FWD",
       "points": 83,
-      "guidePrice": 6.6,
+      "guidePrice": 6.5,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 20.5% of teams.",
+      "note": "Imported from official FPL. Selected by 20.3% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t91.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444102.png",
       "status": "a",
-      "selectedByPercent": 20.5
+      "selectedByPercent": 20.3
     },
     {
       "id": "fpl-608",
@@ -4517,13 +4536,13 @@
       "teamCode": 94,
       "position": "FWD",
       "points": 48,
-      "guidePrice": 7.9,
+      "guidePrice": 8.0,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t94.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p502500.png",
       "status": "a",
-      "selectedByPercent": 13.6
+      "selectedByPercent": 13.0
     },
     {
       "id": "fpl-108",
@@ -4592,7 +4611,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "FWD",
-      "points": 23,
+      "points": 24,
       "guidePrice": 5.1,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -4611,7 +4630,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "FWD",
-      "points": 72,
+      "points": 80,
       "guidePrice": 5.4,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 5.5% of teams.",
@@ -4675,7 +4694,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t8.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p475168.png",
       "status": "d",
-      "selectedByPercent": 35.6
+      "selectedByPercent": 35.5
     },
     {
       "id": "fpl-168",
@@ -4842,11 +4861,11 @@
       "points": 51,
       "guidePrice": 5.0,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 1.1% of teams.",
+      "note": "Imported from official FPL. Selected by 1.0% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t9.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p230730.png",
       "status": "a",
-      "selectedByPercent": 1.1
+      "selectedByPercent": 1.0
     },
     {
       "id": "fpl-193",
@@ -4953,8 +4972,8 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "FWD",
-      "points": 78,
-      "guidePrice": 5.7,
+      "points": 79,
+      "guidePrice": 5.6,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 9.6% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t11.png",
@@ -5013,11 +5032,11 @@
       "points": 0,
       "guidePrice": 4.2,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 4.0% of teams.",
+      "note": "Imported from official FPL. Selected by 3.6% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t54.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p631786.png",
       "status": "a",
-      "selectedByPercent": 4.0
+      "selectedByPercent": 3.6
     },
     {
       "id": "fpl-271",
@@ -5048,7 +5067,7 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "FWD",
-      "points": 12,
+      "points": 13,
       "guidePrice": 4.9,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -5182,7 +5201,7 @@
       "teamCode": 40,
       "position": "FWD",
       "points": 45,
-      "guidePrice": 5.3,
+      "guidePrice": 5.2,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t40.png",
@@ -5239,13 +5258,13 @@
       "teamCode": 40,
       "position": "FWD",
       "points": 2,
-      "guidePrice": 4.3,
+      "guidePrice": 4.2,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 2.0% of teams.",
+      "note": "Imported from official FPL. Selected by 1.9% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t40.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p557012.png",
       "status": "a",
-      "selectedByPercent": 2.0
+      "selectedByPercent": 1.9
     },
     {
       "id": "fpl-346",
@@ -5257,14 +5276,14 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "FWD",
-      "points": 85,
-      "guidePrice": 6.5,
+      "points": 91,
+      "guidePrice": 6.6,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p177815.png",
       "status": "a",
-      "selectedByPercent": 31.0
+      "selectedByPercent": 31.6
     },
     {
       "id": "fpl-349",
@@ -5295,7 +5314,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "FWD",
-      "points": 22,
+      "points": 23,
       "guidePrice": 5.2,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -5378,7 +5397,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t14.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
       "status": "a",
-      "selectedByPercent": 17.7
+      "selectedByPercent": 18.0
     },
     {
       "id": "fpl-688",
@@ -5409,7 +5428,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "FWD",
-      "points": 126,
+      "points": 128,
       "guidePrice": 15.9,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -5450,10 +5469,10 @@
       "points": 19,
       "guidePrice": 5.3,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 0.4% of teams.",
+      "note": "Status: D | Illness - 75% chance of playing | Chance next round: 75%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p458249.png",
-      "status": "a",
+      "status": "d",
       "selectedByPercent": 0.4
     },
     {
@@ -5511,7 +5530,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t4.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p613221.png",
       "status": "a",
-      "selectedByPercent": 0.8
+      "selectedByPercent": 0.7
     },
     {
       "id": "fpl-466",
@@ -5625,7 +5644,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t17.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p463034.png",
       "status": "a",
-      "selectedByPercent": 2.3
+      "selectedByPercent": 2.4
     },
     {
       "id": "fpl-491",
@@ -5694,13 +5713,13 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "FWD",
-      "points": 35,
+      "points": 42,
       "guidePrice": 7.0,
       "lastSeasonPrice": 0,
-      "note": "Chance next round: 100%",
+      "note": "Status: N | Ineligible to face parent club - Expected back 6 Jan | Chance next round: 0%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p438234.png",
-      "status": "a",
+      "status": "n",
       "selectedByPercent": 1.5
     },
     {
@@ -5751,7 +5770,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "FWD",
-      "points": 39,
+      "points": 40,
       "guidePrice": 5.8,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 1.0% of teams.",
@@ -5872,7 +5891,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t3.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p154561.png",
       "status": "a",
-      "selectedByPercent": 42.4
+      "selectedByPercent": 42.7
     },
     {
       "id": "fpl-29",
@@ -5925,11 +5944,11 @@
       "points": 0,
       "guidePrice": 4.0,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 0.4% of teams.",
+      "note": "Imported from official FPL. Selected by 0.3% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t7.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p481283.png",
       "status": "a",
-      "selectedByPercent": 0.4
+      "selectedByPercent": 0.3
     },
     {
       "id": "fpl-59",
@@ -6020,11 +6039,11 @@
       "points": 6,
       "guidePrice": 4.0,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 0.3% of teams.",
+      "note": "Imported from official FPL. Selected by 0.2% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t94.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p235448.png",
       "status": "a",
-      "selectedByPercent": 0.3
+      "selectedByPercent": 0.2
     },
     {
       "id": "fpl-82",
@@ -6043,7 +6062,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t94.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p200720.png",
       "status": "a",
-      "selectedByPercent": 6.0
+      "selectedByPercent": 5.8
     },
     {
       "id": "fpl-83",
@@ -6077,11 +6096,11 @@
       "points": 0,
       "guidePrice": 3.8,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 3.2% of teams.",
+      "note": "Imported from official FPL. Selected by 2.9% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p49262.png",
       "status": "a",
-      "selectedByPercent": 3.2
+      "selectedByPercent": 2.9
     },
     {
       "id": "fpl-109",
@@ -6093,14 +6112,14 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "GK",
-      "points": 97,
+      "points": 99,
       "guidePrice": 5.0,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 28.8% of teams.",
+      "note": "Imported from official FPL. Selected by 29.5% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p489639.png",
       "status": "a",
-      "selectedByPercent": 28.8
+      "selectedByPercent": 29.5
     },
     {
       "id": "fpl-141",
@@ -6138,7 +6157,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t8.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p98980.png",
       "status": "a",
-      "selectedByPercent": 3.4
+      "selectedByPercent": 3.3
     },
     {
       "id": "fpl-560",
@@ -6397,14 +6416,14 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "GK",
-      "points": 50,
-      "guidePrice": 5.5,
+      "points": 56,
+      "guidePrice": 5.4,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 7.2% of teams.",
+      "note": "Imported from official FPL. Selected by 7.3% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t11.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p111234.png",
       "status": "a",
-      "selectedByPercent": 7.2
+      "selectedByPercent": 7.3
     },
     {
       "id": "fpl-227",
@@ -6588,7 +6607,7 @@
       "teamCode": 88,
       "position": "GK",
       "points": 88,
-      "guidePrice": 4.7,
+      "guidePrice": 4.8,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 15.5% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
@@ -6628,11 +6647,11 @@
       "points": 0,
       "guidePrice": 3.8,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 3.3% of teams.",
+      "note": "Imported from official FPL. Selected by 2.9% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t40.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p112520.png",
       "status": "a",
-      "selectedByPercent": 3.3
+      "selectedByPercent": 2.9
     },
     {
       "id": "fpl-564",
@@ -6739,14 +6758,14 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "GK",
-      "points": 85,
+      "points": 91,
       "guidePrice": 5.2,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 11.8% of teams.",
+      "note": "Imported from official FPL. Selected by 11.7% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p432720.png",
       "status": "a",
-      "selectedByPercent": 11.8
+      "selectedByPercent": 11.7
     },
     {
       "id": "fpl-629",
@@ -6780,11 +6799,11 @@
       "points": 68,
       "guidePrice": 5.5,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 4.7% of teams.",
+      "note": "Imported from official FPL. Selected by 4.8% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t14.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p116535.png",
       "status": "a",
-      "selectedByPercent": 4.7
+      "selectedByPercent": 4.8
     },
     {
       "id": "fpl-355",
@@ -6929,7 +6948,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "GK",
-      "points": 0,
+      "points": 10,
       "guidePrice": 4.9,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.0% of teams.",
@@ -7008,11 +7027,11 @@
       "points": 38,
       "guidePrice": 4.7,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 5.9% of teams.",
+      "note": "Imported from official FPL. Selected by 5.8% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465247.png",
       "status": "a",
-      "selectedByPercent": 5.9
+      "selectedByPercent": 5.8
     },
     {
       "id": "fpl-443",
@@ -7141,11 +7160,11 @@
       "points": 39,
       "guidePrice": 4.9,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 1.1% of teams.",
+      "note": "Imported from official FPL. Selected by 1.2% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t17.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p85633.png",
       "status": "a",
-      "selectedByPercent": 1.1
+      "selectedByPercent": 1.2
     },
     {
       "id": "fpl-495",
@@ -7160,10 +7179,10 @@
       "points": 0,
       "guidePrice": 4.0,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 0.8% of teams.",
+      "note": "Status: I | Calf injury - Unknown return date | Chance next round: 0%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p214572.png",
-      "status": "a",
+      "status": "i",
       "selectedByPercent": 0.8
     },
     {
@@ -7183,7 +7202,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p67089.png",
       "status": "i",
-      "selectedByPercent": 12.6
+      "selectedByPercent": 12.3
     },
     {
       "id": "fpl-671",
@@ -7214,14 +7233,14 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "GK",
-      "points": 71,
+      "points": 74,
       "guidePrice": 4.5,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 15.9% of teams.",
+      "note": "Imported from official FPL. Selected by 16.3% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p485055.png",
       "status": "a",
-      "selectedByPercent": 15.9
+      "selectedByPercent": 16.3
     },
     {
       "id": "fpl-689",
@@ -7595,13 +7614,13 @@
       "teamCode": 3,
       "position": "MID",
       "points": 83,
-      "guidePrice": 6.8,
+      "guidePrice": 6.9,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 21.8% of teams.",
+      "note": "Imported from official FPL. Selected by 22.2% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t3.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p184029.png",
       "status": "a",
-      "selectedByPercent": 21.8
+      "selectedByPercent": 22.2
     },
     {
       "id": "fpl-52",
@@ -7620,7 +7639,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t7.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p653481.png",
       "status": "d",
-      "selectedByPercent": 4.1
+      "selectedByPercent": 4.2
     },
     {
       "id": "fpl-44",
@@ -7753,7 +7772,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t7.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p577285.png",
       "status": "a",
-      "selectedByPercent": 0.8
+      "selectedByPercent": 0.7
     },
     {
       "id": "fpl-54",
@@ -7867,7 +7886,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t7.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p614071.png",
       "status": "a",
-      "selectedByPercent": 11.7
+      "selectedByPercent": 12.0
     },
     {
       "id": "fpl-631",
@@ -8129,11 +8148,11 @@
       "points": 86,
       "guidePrice": 6.7,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 27.7% of teams.",
+      "note": "Imported from official FPL. Selected by 27.9% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t91.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p201658.png",
       "status": "a",
-      "selectedByPercent": 27.7
+      "selectedByPercent": 27.9
     },
     {
       "id": "fpl-76",
@@ -8411,7 +8430,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "MID",
-      "points": 38,
+      "points": 40,
       "guidePrice": 5.5,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -8430,7 +8449,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "MID",
-      "points": 63,
+      "points": 64,
       "guidePrice": 5.2,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -8506,14 +8525,14 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "MID",
-      "points": 91,
+      "points": 94,
       "guidePrice": 5.1,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 7.4% of teams.",
+      "note": "Imported from official FPL. Selected by 7.5% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p514254.png",
       "status": "a",
-      "selectedByPercent": 7.4
+      "selectedByPercent": 7.5
     },
     {
       "id": "fpl-124",
@@ -8525,14 +8544,14 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "MID",
-      "points": 103,
+      "points": 108,
       "guidePrice": 6.4,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 48.6% of teams.",
+      "note": "Imported from official FPL. Selected by 49.8% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p60307.png",
       "status": "a",
-      "selectedByPercent": 48.6
+      "selectedByPercent": 49.8
     },
     {
       "id": "fpl-123",
@@ -8544,7 +8563,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "MID",
-      "points": 50,
+      "points": 52,
       "guidePrice": 5.8,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -8601,7 +8620,7 @@
       "clubShort": "BHA",
       "teamCode": 36,
       "position": "MID",
-      "points": 11,
+      "points": 12,
       "guidePrice": 5.8,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -8659,7 +8678,7 @@
       "teamCode": 36,
       "position": "MID",
       "points": 0,
-      "guidePrice": 4.3,
+      "guidePrice": 4.2,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.2% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
@@ -8889,11 +8908,11 @@
       "points": 75,
       "guidePrice": 6.6,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 6.1% of teams.",
+      "note": "Imported from official FPL. Selected by 6.0% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t8.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p247632.png",
       "status": "a",
-      "selectedByPercent": 6.1
+      "selectedByPercent": 6.0
     },
     {
       "id": "fpl-662",
@@ -8931,7 +8950,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t8.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244851.png",
       "status": "a",
-      "selectedByPercent": 17.5
+      "selectedByPercent": 16.9
     },
     {
       "id": "fpl-164",
@@ -8965,11 +8984,11 @@
       "points": 81,
       "guidePrice": 8.1,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 44.2% of teams.",
+      "note": "Imported from official FPL. Selected by 43.7% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t8.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244850.png",
       "status": "a",
-      "selectedByPercent": 44.2
+      "selectedByPercent": 43.7
     },
     {
       "id": "fpl-690",
@@ -9383,11 +9402,11 @@
       "points": 5,
       "guidePrice": 4.1,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 4.7% of teams.",
+      "note": "Imported from official FPL. Selected by 4.6% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t31.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p108413.png",
       "status": "a",
-      "selectedByPercent": 4.7
+      "selectedByPercent": 4.6
     },
     {
       "id": "fpl-219",
@@ -9533,7 +9552,7 @@
       "teamCode": 31,
       "position": "MID",
       "points": 26,
-      "guidePrice": 4.9,
+      "guidePrice": 4.8,
       "lastSeasonPrice": 0,
       "note": "Status: I | Ankle injury - Expected back 2 Jan | Chance next round: 0%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t31.png",
@@ -9589,7 +9608,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "MID",
-      "points": 7,
+      "points": 10,
       "guidePrice": 4.7,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.1% of teams.",
@@ -9608,7 +9627,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "MID",
-      "points": 42,
+      "points": 45,
       "guidePrice": 5.0,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -9627,14 +9646,14 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "MID",
-      "points": 75,
+      "points": 78,
       "guidePrice": 6.6,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 5.4% of teams.",
+      "note": "Imported from official FPL. Selected by 5.5% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t11.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p215413.png",
       "status": "a",
-      "selectedByPercent": 5.4
+      "selectedByPercent": 5.5
     },
     {
       "id": "fpl-245",
@@ -9665,7 +9684,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "MID",
-      "points": 49,
+      "points": 52,
       "guidePrice": 6.0,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -9684,7 +9703,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "MID",
-      "points": 38,
+      "points": 41,
       "guidePrice": 5.4,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.3% of teams.",
@@ -9725,10 +9744,10 @@
       "points": 21,
       "guidePrice": 6.5,
       "lastSeasonPrice": 0,
-      "note": "Status: N | Ineligible to face parent club - Expected back 1 Jan | Chance next round: 0%",
+      "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t11.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p114283.png",
-      "status": "n",
+      "status": "a",
       "selectedByPercent": 0.3
     },
     {
@@ -9741,7 +9760,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "MID",
-      "points": 28,
+      "points": 29,
       "guidePrice": 5.2,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -9760,7 +9779,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "MID",
-      "points": 19,
+      "points": 22,
       "guidePrice": 5.7,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.1% of teams.",
@@ -9798,7 +9817,7 @@
       "clubShort": "EVE",
       "teamCode": 11,
       "position": "MID",
-      "points": 29,
+      "points": 30,
       "guidePrice": 4.9,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -9951,7 +9970,7 @@
       "teamCode": 54,
       "position": "MID",
       "points": 50,
-      "guidePrice": 5.1,
+      "guidePrice": 5.0,
       "lastSeasonPrice": 0,
       "note": "Status: I | Ankle injury - Expected back 16 Jan | Chance next round: 0%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t54.png",
@@ -10102,7 +10121,7 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "MID",
-      "points": 72,
+      "points": 73,
       "guidePrice": 5.0,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -10121,7 +10140,7 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "MID",
-      "points": 20,
+      "points": 21,
       "guidePrice": 5.0,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -10140,14 +10159,14 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "MID",
-      "points": 24,
+      "points": 27,
       "guidePrice": 4.3,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p101282.png",
       "status": "a",
-      "selectedByPercent": 0.6
+      "selectedByPercent": 0.5
     },
     {
       "id": "fpl-288",
@@ -10162,11 +10181,11 @@
       "points": 0,
       "guidePrice": 4.2,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 0.3% of teams.",
+      "note": "Imported from official FPL. Selected by 0.2% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p171270.png",
       "status": "a",
-      "selectedByPercent": 0.3
+      "selectedByPercent": 0.2
     },
     {
       "id": "fpl-340",
@@ -10178,7 +10197,7 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "MID",
-      "points": 15,
+      "points": 17,
       "guidePrice": 5.0,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -10200,10 +10219,10 @@
       "points": 29,
       "guidePrice": 4.9,
       "lastSeasonPrice": 0,
-      "note": "Status: S | Suspended until 2 Jan | Chance next round: 0%",
+      "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p469266.png",
-      "status": "s",
+      "status": "a",
       "selectedByPercent": 0.0
     },
     {
@@ -10235,7 +10254,7 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "MID",
-      "points": 5,
+      "points": 6,
       "guidePrice": 4.7,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.0% of teams.",
@@ -10349,7 +10368,7 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "MID",
-      "points": 3,
+      "points": 4,
       "guidePrice": 5.0,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.0% of teams.",
@@ -10368,7 +10387,7 @@
       "clubShort": "HUL",
       "teamCode": 88,
       "position": "MID",
-      "points": 51,
+      "points": 53,
       "guidePrice": 4.5,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 3.6% of teams.",
@@ -10805,7 +10824,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "MID",
-      "points": 57,
+      "points": 60,
       "guidePrice": 5.3,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -10938,7 +10957,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "MID",
-      "points": 37,
+      "points": 48,
       "guidePrice": 4.8,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.3% of teams.",
@@ -10976,7 +10995,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "MID",
-      "points": 49,
+      "points": 52,
       "guidePrice": 5.6,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -10995,14 +11014,14 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "MID",
-      "points": 38,
+      "points": 52,
       "guidePrice": 5.9,
       "lastSeasonPrice": 0,
-      "note": "Status: D | Knock - 50% chance of playing | Chance next round: 50%",
+      "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p466525.png",
-      "status": "d",
-      "selectedByPercent": 1.2
+      "status": "a",
+      "selectedByPercent": 1.3
     },
     {
       "id": "fpl-345",
@@ -11014,7 +11033,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "MID",
-      "points": 43,
+      "points": 46,
       "guidePrice": 4.9,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.3% of teams.",
@@ -11033,7 +11052,7 @@
       "clubShort": "LEE",
       "teamCode": 2,
       "position": "MID",
-      "points": 29,
+      "points": 33,
       "guidePrice": 6.1,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -11173,7 +11192,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t14.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
       "status": "d",
-      "selectedByPercent": 5.3
+      "selectedByPercent": 5.4
     },
     {
       "id": "fpl-371",
@@ -11325,7 +11344,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t14.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
       "status": "a",
-      "selectedByPercent": 16.1
+      "selectedByPercent": 16.3
     },
     {
       "id": "fpl-366",
@@ -11338,13 +11357,13 @@
       "teamCode": 14,
       "position": "MID",
       "points": 89,
-      "guidePrice": 8.1,
+      "guidePrice": 8.0,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t14.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p494595.png",
       "status": "a",
-      "selectedByPercent": 33.6
+      "selectedByPercent": 35.1
     },
     {
       "id": "fpl-628",
@@ -11375,7 +11394,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "MID",
-      "points": 62,
+      "points": 65,
       "guidePrice": 6.2,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -11394,7 +11413,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "MID",
-      "points": 22,
+      "points": 25,
       "guidePrice": 5.5,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.3% of teams.",
@@ -11413,14 +11432,14 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "MID",
-      "points": 60,
+      "points": 63,
       "guidePrice": 7.4,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 16.7% of teams.",
+      "note": "Imported from official FPL. Selected by 16.6% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t43.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p466052.png",
       "status": "a",
-      "selectedByPercent": 16.7
+      "selectedByPercent": 16.6
     },
     {
       "id": "fpl-400",
@@ -11432,7 +11451,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "MID",
-      "points": 52,
+      "points": 54,
       "guidePrice": 7.4,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -11473,11 +11492,11 @@
       "points": 56,
       "guidePrice": 6.8,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 4.0% of teams.",
+      "note": "Imported from official FPL. Selected by 3.9% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t43.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p448047.png",
       "status": "a",
-      "selectedByPercent": 4.0
+      "selectedByPercent": 3.9
     },
     {
       "id": "fpl-398",
@@ -11584,7 +11603,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "MID",
-      "points": 57,
+      "points": 58,
       "guidePrice": 5.6,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 4.0% of teams.",
@@ -11679,7 +11698,7 @@
       "clubShort": "MCI",
       "teamCode": 43,
       "position": "MID",
-      "points": 45,
+      "points": 48,
       "guidePrice": 8.1,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -11737,13 +11756,13 @@
       "teamCode": 1,
       "position": "MID",
       "points": 92,
-      "guidePrice": 11.7,
+      "guidePrice": 11.8,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p141746.png",
       "status": "a",
-      "selectedByPercent": 23.3
+      "selectedByPercent": 22.0
     },
     {
       "id": "fpl-131",
@@ -11815,11 +11834,11 @@
       "points": 63,
       "guidePrice": 7.7,
       "lastSeasonPrice": 0,
-      "note": "Status: D | Unspecified injury - 75% chance of playing | Chance next round: 75%",
+      "note": "Status: D | Unspecified injury - 50% chance of playing | Chance next round: 50%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p430871.png",
       "status": "d",
-      "selectedByPercent": 4.6
+      "selectedByPercent": 4.5
     },
     {
       "id": "fpl-415",
@@ -11929,11 +11948,11 @@
       "points": 65,
       "guidePrice": 7.5,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 10.7% of teams.",
+      "note": "Imported from official FPL. Selected by 10.6% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p446008.png",
       "status": "a",
-      "selectedByPercent": 10.7
+      "selectedByPercent": 10.6
     },
     {
       "id": "fpl-430",
@@ -11948,10 +11967,10 @@
       "points": 20,
       "guidePrice": 5.4,
       "lastSeasonPrice": 0,
-      "note": "Chance next round: 100%",
+      "note": "Status: D | Unspecified injury - 75% chance of playing | Chance next round: 75%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p184341.png",
-      "status": "a",
+      "status": "d",
       "selectedByPercent": 0.1
     },
     {
@@ -11965,13 +11984,13 @@
       "teamCode": 1,
       "position": "MID",
       "points": 30,
-      "guidePrice": 6.8,
+      "guidePrice": 6.9,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t1.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p176297.png",
       "status": "a",
-      "selectedByPercent": 2.6
+      "selectedByPercent": 2.3
     },
     {
       "id": "fpl-43",
@@ -12043,11 +12062,11 @@
       "points": 100,
       "guidePrice": 6.7,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 29.2% of teams.",
+      "note": "Imported from official FPL. Selected by 28.7% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t4.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p201666.png",
       "status": "a",
-      "selectedByPercent": 29.2
+      "selectedByPercent": 28.7
     },
     {
       "id": "fpl-454",
@@ -12332,7 +12351,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t17.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p222531.png",
       "status": "a",
-      "selectedByPercent": 12.1
+      "selectedByPercent": 12.5
     },
     {
       "id": "fpl-482",
@@ -12496,7 +12515,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "MID",
-      "points": 21,
+      "points": 22,
       "guidePrice": 5.4,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -12515,7 +12534,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "MID",
-      "points": 17,
+      "points": 19,
       "guidePrice": 5.3,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -12534,7 +12553,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "MID",
-      "points": 39,
+      "points": 43,
       "guidePrice": 5.5,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.6% of teams.",
@@ -12572,7 +12591,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "MID",
-      "points": 38,
+      "points": 40,
       "guidePrice": 4.8,
       "lastSeasonPrice": 0,
       "note": "Imported from official FPL. Selected by 0.2% of teams.",
@@ -12594,11 +12613,11 @@
       "points": 53,
       "guidePrice": 6.4,
       "lastSeasonPrice": 0,
-      "note": "Chance next round: 100%",
+      "note": "Status: D | Knee injury - 75% chance of playing | Chance next round: 75%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p460842.png",
-      "status": "a",
-      "selectedByPercent": 1.1
+      "status": "d",
+      "selectedByPercent": 1.0
     },
     {
       "id": "fpl-521",
@@ -12636,7 +12655,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p172780.png",
       "status": "a",
-      "selectedByPercent": 2.2
+      "selectedByPercent": 2.1
     },
     {
       "id": "fpl-523",
@@ -12762,7 +12781,7 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "MID",
-      "points": 27,
+      "points": 33,
       "guidePrice": 5.6,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
@@ -12784,10 +12803,10 @@
       "points": 46,
       "guidePrice": 5.1,
       "lastSeasonPrice": 0,
-      "note": "Chance next round: 100%",
+      "note": "Status: D | Illness - 75% chance of playing | Chance next round: 75%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p432422.png",
-      "status": "a",
+      "status": "d",
       "selectedByPercent": 1.3
     },
     {
@@ -12800,14 +12819,14 @@
       "clubShort": "TOT",
       "teamCode": 6,
       "position": "MID",
-      "points": 25,
+      "points": 26,
       "guidePrice": 4.4,
       "lastSeasonPrice": 0,
       "note": "Chance next round: 100%",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t6.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p611917.png",
       "status": "a",
-      "selectedByPercent": 0.6
+      "selectedByPercent": 0.5
     },
     {
       "id": "fpl-513",
@@ -12860,11 +12879,11 @@
       "points": 31,
       "guidePrice": 4.4,
       "lastSeasonPrice": 0,
-      "note": "Imported from official FPL. Selected by 0.5% of teams.",
+      "note": "Imported from official FPL. Selected by 0.4% of teams.",
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t56.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p696104.png",
       "status": "a",
-      "selectedByPercent": 0.5
+      "selectedByPercent": 0.4
     },
     {
       "id": "fpl-673",
@@ -13054,7 +13073,7 @@
       "badgeUrl": "https://resources.premierleague.com/premierleague/badges/100/t56.png",
       "photoUrl": "https://resources.premierleague.com/premierleague/photos/players/110x140/p577669.png",
       "status": "a",
-      "selectedByPercent": 0.3
+      "selectedByPercent": 0.2
     },
     {
       "id": "fpl-549",
